@@ -1,10 +1,10 @@
 import random
 
-# Funcion que genera un numero entero aleatorio del 1 al 5
+# Funcion que genera un numero aleatorio entero del 1 al 5
 def num_aleatorio_5():
     return random.randint(1, 5)
 
-# Funcion que genera un numero entero aleatorio del 1 al 7
+# Funcion que genera un numero aleatorio entero del 1 al 7
 # a partir de la funcion previa. El resultado de usar dos veces
 # la funcion anterior lleva a un numero aleatorio entre 1 y
 # 25. Por ello, se cogen los valores unicamente por debajo o iguales
